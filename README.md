@@ -10,14 +10,12 @@ Opens any file. Mac, Windows, Linux and [browser](https://nuance-dev.github.io/a
 
 ### For the Mac
 
-| | |
-|---|---|
-| [**Web**](https://github.com/nuance-dev/Web) | Browser with local AI |
-| [**Medio**](https://github.com/nuance-dev/medio) | Compare two texts as you type |
-| [**Achico**](https://github.com/nuance-dev/achico) | Make files smaller |
-| [**Convierto**](https://github.com/nuance-dev/convierto) | Convert files |
-| [**Figura**](https://github.com/nuance-dev/figura) | Remove image backgrounds |
-| [**Wilds**](https://github.com/nuance-dev/wilds) | See what your AI agents are doing |
+- [**Web**](https://github.com/nuance-dev/Web): browser with local AI
+- [**Medio**](https://github.com/nuance-dev/medio): compare two texts as you type
+- [**Achico**](https://github.com/nuance-dev/achico): make files smaller
+- [**Convierto**](https://github.com/nuance-dev/convierto): convert files
+- [**Figura**](https://github.com/nuance-dev/figura): remove image backgrounds
+- [**Wilds**](https://github.com/nuance-dev/wilds): see what your AI agents are doing
 
 ### Museum of Models
 
