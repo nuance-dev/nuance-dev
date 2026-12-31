@@ -17,8 +17,8 @@ The whole collection is open data under CC BY 4.0: [museumofmodels/collection](h
 - [**Medio**](https://github.com/nuance-dev/medio)  
   Minimal realtime diff checker.
 
-- [**Pinto**](https://github.com/nuance-dev/Pinto)  
-  Terminal wrapper for macOS.
+- [**Achico**](https://github.com/nuance-dev/achico)  
+  Local file compressor.
 
-- [**Klic**](https://github.com/nuance-dev/klic)  
-  Input overlay for recordings and demos.
+- [**Convierto**](https://github.com/nuance-dev/convierto)  
+  Native file converter.
