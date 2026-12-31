@@ -2,11 +2,11 @@
 
 Small tools with quiet interfaces. Local-first, fast, and free.
 
-### <img src="https://raw.githubusercontent.com/nuance-dev/anyfile/main/docs/icon.png" width="28" align="center" alt=""> [Anyfile](https://github.com/nuance-dev/anyfile)
+### <img src="https://raw.githubusercontent.com/nuance-dev/muestro/main/docs/icon.png" width="28" align="center" alt=""> [Muestro](https://github.com/nuance-dev/muestro)
 
-Opens any file. Mac, Windows, Linux and [browser](https://nuance-dev.github.io/anyfile/).
+Opens any file. Mac, Windows, Linux and [browser](https://nuance-dev.github.io/muestro/).
 
-<a href="https://nuance-dev.github.io/anyfile/desk/"><img src="https://raw.githubusercontent.com/nuance-dev/anyfile/main/docs/hero.webp" width="720" alt="A desktop with fifteen files, from Figma to a Super Nintendo game. Each is double-clicked and opens in Anyfile"></a>
+<a href="https://nuance-dev.github.io/muestro/desk/"><img src="https://raw.githubusercontent.com/nuance-dev/muestro/main/docs/hero.webp" width="720" alt="A desktop with fifteen files, from Figma to a Super Nintendo game. Each is double-clicked and opens in Muestro"></a>
 
 ### For the Mac
 
